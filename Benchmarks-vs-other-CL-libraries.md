@@ -7,7 +7,7 @@ Speed and memory comparison of qbase64 with [cl-base64](http://www.cliki.net/cl-
 * OS: macOS 10.13.1
 * SBCL: 1.4.1
 * Library versions
-  * qbase64: 0.1.0
+  * qbase64: 0.1.1
   * cl-base64: 3.1
   * s-base64: 2
 
@@ -29,14 +29,14 @@ encode
 qbase64
 -------
 Result: Success
-real         0.89
-user         0.79
+real         0.77
+user         0.71
 sys          0.06
-  28372992  maximum resident set size
+  28430336  maximum resident set size
          0  average shared memory size
          0  average unshared data size
          0  average unshared stack size
-      7484  page reclaims
+      7494  page reclaims
          0  page faults
          0  swaps
          0  block input operations
@@ -45,19 +45,19 @@ sys          0.06
          0  messages received
          1  signals received
          0  voluntary context switches
-      1281  involuntary context switches
+       944  involuntary context switches
 
 cl-base64
 ---------
 Result: Success
-real         3.00
-user         2.81
+real         2.91
+user         2.80
 sys          0.09
- 121819136  maximum resident set size
+ 121827328  maximum resident set size
          0  average shared memory size
          0  average unshared data size
          0  average unshared stack size
-     30118  page reclaims
+     30120  page reclaims
          0  page faults
          0  swaps
          0  block input operations
@@ -66,42 +66,42 @@ sys          0.09
          0  messages received
          1  signals received
          0  voluntary context switches
-      2396  involuntary context switches
+      2084  involuntary context switches
 
 s-base64
 --------
 Result: Success
-real         3.86
-user         3.72
-sys          0.07
-  16781312  maximum resident set size
+real         3.78
+user         3.70
+sys          0.06
+  16744448  maximum resident set size
          0  average shared memory size
          0  average unshared data size
          0  average unshared stack size
-      4453  page reclaims
-        13  page faults
+      4469  page reclaims
+         0  page faults
          0  swaps
          0  block input operations
          0  block output operations
          0  messages sent
          0  messages received
          1  signals received
-         2  voluntary context switches
-      3249  involuntary context switches
+         0  voluntary context switches
+      2661  involuntary context switches
 
 decode
 ======
 qbase64
 -------
 Result: Success
-real         1.68
-user         1.57
-sys          0.07
-  25812992  maximum resident set size
+real         1.62
+user         1.54
+sys          0.06
+  25808896  maximum resident set size
          0  average shared memory size
          0  average unshared data size
          0  average unshared stack size
-      6855  page reclaims
+      6853  page reclaims
          0  page faults
          0  swaps
          0  block input operations
@@ -110,19 +110,19 @@ sys          0.07
          0  messages received
          1  signals received
          0  voluntary context switches
-      1708  involuntary context switches
+      1672  involuntary context switches
 
 cl-base64
 ---------
 Result: Success
-real         1.92
+real         1.89
 user         1.68
-sys          0.19
- 368517120  maximum resident set size
+sys          0.18
+ 368521216  maximum resident set size
          0  average shared memory size
          0  average unshared data size
          0  average unshared stack size
-     90362  page reclaims
+     90363  page reclaims
          0  page faults
          0  swaps
          0  block input operations
@@ -131,19 +131,19 @@ sys          0.19
          0  messages received
          1  signals received
          0  voluntary context switches
-      1727  involuntary context switches
+      1430  involuntary context switches
 
 s-base64
 --------
 Result: Success
-real         5.25
-user         5.06
-sys          0.08
-  16769024  maximum resident set size
+real         5.11
+user         5.01
+sys          0.07
+  16777216  maximum resident set size
          0  average shared memory size
          0  average unshared data size
          0  average unshared stack size
-      4474  page reclaims
+      4465  page reclaims
          0  page faults
          0  swaps
          0  block input operations
@@ -152,5 +152,5 @@ sys          0.08
          0  messages received
          1  signals received
          0  voluntary context switches
-      4397  involuntary context switches
+      3824  involuntary context switches
 ```
